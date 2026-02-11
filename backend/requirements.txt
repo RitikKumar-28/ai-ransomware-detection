@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+psutil
+watchdog
+scikit-learn
+pandas
+numpy
+python-multipart
+websockets
